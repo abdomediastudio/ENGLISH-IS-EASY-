@@ -82,5 +82,56 @@
         "answer": "How do I put this?"
       }
     ]
+  },
+  {
+    "ep_num": 2,
+    "id": "ep02_airport_hotel_english_v58",
+    "level": "A2–B1",
+    "playlist": "Real-Life & Travel",
+    "title": "Airport & Hotel English Without Panic (Real Dialogues + Live Shadowing)",
+    "topic_title": "Airport & Hotel English Without Panic",
+    "pdfs": [],
+    "phrases": [
+      [
+        "Could you point me toward",
+        "Ask for directions politely"
+      ],
+      [
+        "Is breakfast included",
+        "Check morning meal details"
+      ],
+      [
+        "Can I check my bag early",
+        "Drop luggage before check-in"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "Could you please give me my room key right now?",
+        "native": "Hi, I'm checking in, the name is David."
+      },
+      {
+        "mistake": "Where I can find my hotel room key please?",
+        "native": "Could you tell me where my room key is?"
+      },
+      {
+        "mistake": "Where is the gate?",
+        "native": "Could you point me toward the exit"
+      },
+      {
+        "mistake": "I want breakfast time.",
+        "native": "Is breakfast included in my room?"
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "You arrive at the hotel tired. You want to know if breakfast is included in your booking. What do you say to the receptionist?",
+        "answer": "Ask about breakfast immediately"
+      },
+      {
+        "prompt": "You are at a busy airport terminal and need baggage drop. How do you ask a nearby staff member for directions?",
+        "answer": "Use polite pointing phrases"
+      }
+    ]
   }
 ]
