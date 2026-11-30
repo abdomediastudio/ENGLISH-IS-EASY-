@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English is Easy — Free 10-Language Study PDFs & Practice</title>
+<style>
+:root{--bg:#141210;--card:#1e1b18;--paper:#f4eee4;--gold:#e6b85c;--txt:#f5f0e8;--mut:#b5ada0;--bd:rgba(255,255,255,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;min-height:100vh}
+.wrap{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--bd);padding-bottom:18px;margin-bottom:24px}
+.brand{font-size:1.35rem;font-weight:800;letter-spacing:-.02em}.brand span{color:var(--gold)}
+.sub{color:var(--mut);font-size:.9rem}
+.search{width:100%;max-width:340px;background:var(--card);border:1px solid var(--bd);color:var(--txt);padding:10px 14px;border-radius:10px;font-size:.95rem}
+.ep-card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:24px;margin-bottom:20px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.badge{display:inline-block;background:var(--gold);color:#161412;font-weight:800;font-size:.75rem;padding:4px 10px;border-radius:6px;letter-spacing:.04em;margin-bottom:10px}
+h1{font-size:1.65rem;margin-bottom:8px;line-height:1.25}
+h2{font-size:1.1rem;color:var(--gold);margin:22px 0 12px;text-transform:uppercase;letter-spacing:.05em;font-size:.85rem}
+.pdf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.pdf-btn{display:flex;align-items:center;gap:8px;background:#28241f;border:1px solid rgba(230,184,92,.28);color:var(--txt);text-decoration:none;padding:11px 13px;border-radius:11px;font-weight:600;font-size:.9rem;transition:.15s}
+.pdf-btn:hover{background:var(--gold);color:#161412;transform:translateY(-1px)}
+.phrase-grid{display:grid;gap:10px}
+.p-item{background:var(--paper);color:#1b1815;border-left:5px solid var(--gold);padding:13px 16px;border-radius:10px}
+.p-item b{display:block;font-size:1.02rem}.p-item span{color:#5a5248;font-size:.9rem}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+@media(max-width:640px){.mv{grid-template-columns:1fr}}
+.bad{background:#2b1b19;border:1px solid rgba(235,100,90,.35);padding:12px;border-radius:10px}
+.good{background:#1b2922;border:1px solid rgba(90,210,140,.35);padding:12px;border-radius:10px}
+.quiz-box{background:#25211d;border:1px solid var(--bd);border-radius:12px;padding:15px;margin-bottom:10px}
+.ans-btn{margin-top:8px;background:var(--gold);color:#161412;border:none;padding:7px 14px;border-radius:8px;font-weight:700;cursor:pointer}
+.ans{display:none;margin-top:10px;padding:10px;background:#19261f;border-radius:8px;color:#b9f0cf;font-weight:600}
+.list{display:grid;gap:12px;margin-top:14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);border:1px solid var(--bd);padding:16px;border-radius:14px;text-decoration:none;color:var(--txt)}
+.row:hover{border-color:var(--gold)}
+.back{display:inline-block;color:var(--gold);text-decoration:none;font-weight:700;margin-bottom:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><div class="brand">English is <span>Easy</span></div><div class="sub">Free 10-Language Study PDFs & Interactive Practice</div></div>
+    <input id="q" class="search" placeholder="Search episode # or topic...">
+  </header>
+  <main id="app">Loading episodes...</main>
+</div>
+<script>
+const LANGS={ar:"🇸🇦 العربية",es:"🇪🇸 Español",de:"🇩🇪 Deutsch",fr:"🇫🇷 Français",pt:"🇧🇷 Português",tr:"🇹🇷 Türkçe",it:"🇮🇹 Italiano",ru:"🇷🇺 Русский",id:"🇮🇩 Indonesia",vi:"🇻🇳 Tiếng Việt"};
+let DATA=[];
+const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function render(){
+  const app=document.getElementById("app"), epParam=new URLSearchParams(location.search).get("ep"), q=(document.getElementById("q").value||"").trim().toLowerCase();
+  if(epParam && !q){
+    const num=parseInt(epParam,10), ep=DATA.find(x=>x.ep_num===num)||DATA[0];
+    if(!ep){app.innerHTML="<p>Episode not found yet.</p>";return;}
+    const pdfs=(ep.pdfs||[]).map(p=>`<a class="pdf-btn" href="${esc(p.path)}" target="_blank" download>${LANGS[p.lang]||p.lang.toUpperCase()} — PDF</a>`).join("");
+    const phrases=(ep.phrases||[]).map(x=>`<div class="p-item"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("");
+    const mvs=(ep.mistakes||[]).map(m=>`<div class="mv"><div class="bad"><small style="color:#ff948a">AVOID</small><div>${esc(m.mistake)}</div></div><div class="good"><small style="color:#86e8ae">SAY INSTEAD</small><div><b>${esc(m.native)}</b></div></div></div>`).join("");
+    const qz=(ep.quizzes||[]).map((x,i)=>`<div class="quiz-box"><div><b>Challenge ${i+1}:</b> ${esc(x.prompt)}</div><button class="ans-btn" onclick="document.getElementById('a${i}').style.display='block'">Show Natural Answer</button><div id="a${i}" class="ans">${esc(x.answer)}</div></div>`).join("");
+    app.innerHTML=`<a class="back" href="./">← All Episodes</a><div class="ep-card"><span class="badge">EPISODE ${String(ep.ep_num).padStart(2,"0")} · ${esc(ep.level||"A2–B1")}</span><h1>${esc(ep.topic_title||ep.title)}</h1><p class="sub">${esc(ep.playlist||"English is Easy Podcast")}</p><h2>1. Download Free Study PDF (10 Languages)</h2><div class="pdf-grid">${pdfs||"<p class='sub'>PDFs uploading shortly.</p>"}</div>${phrases?`<h2>2. Key Phrases</h2><div class="phrase-grid">${phrases}</div>`:""}${mvs?`<h2>3. Mistake vs. Native English</h2>${mvs}`:""}${qz?`<h2>4. Interactive Speaking Check</h2>${qz}`:""}</div>`;
+    return;
+  }
+  const filtered=DATA.filter(e=>!q||String(e.ep_num).includes(q)||(e.title+e.topic_title+e.playlist).toLowerCase().includes(q));
+  app.innerHTML=`<div class="list">${filtered.map(e=>`<a class="row" href="?ep=${String(e.ep_num).padStart(2,"0")}"><div><span class="badge">EP ${String(e.ep_num).padStart(2,"0")}</span><div style="font-weight:700;font-size:1.05rem">${esc(e.topic_title||e.title)}</div><div class="sub">${esc(e.playlist||"A2–B1 Podcast")} · ${(e.pdfs||[]).length} Language PDFs</div></div><div style="color:var(--gold);font-weight:800">Open →</div></a>`).join("")||"<p class='sub'>No matching episodes yet.</p>"}</div>`;
+}
+document.getElementById("q").addEventListener("input",render);
+fetch("episodes.json?v="+Date.now()).then(r=>r.json()).then(d=>{DATA=d.sort((a,b)=>a.ep_num-b.ep_num);render();}).catch(()=>{document.getElementById("app").innerHTML="<p class='sub'>Episodes are being published — refresh in 30 seconds.</p>";});
+</script>
+</body>
+</html>

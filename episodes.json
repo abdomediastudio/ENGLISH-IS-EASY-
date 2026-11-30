@@ -1,0 +1,86 @@
+[
+  {
+    "ep_num": 1,
+    "id": "ep01_understand_cant_speak_v58",
+    "level": "A2–B1",
+    "playlist": "Speak Without Freezing",
+    "title": "Why You Understand English But Can't Speak (And How to Fix It Today)",
+    "topic_title": "Why You Understand English But Can't Speak",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep01/ep01_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep01/ep01_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep01/ep01_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep01/ep01_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep01/ep01_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep01/ep01_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep01/ep01_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep01/ep01_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep01/ep01_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep01/ep01_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "Let me think about that for a second.",
+        "Buy 2 calm seconds without awkward silence"
+      ],
+      [
+        "That's a good question, honestly...",
+        "Respond warmly to unexpected questions"
+      ],
+      [
+        "How do I put this?",
+        "Talk around a missing word using simple English"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "Wait... how do I translate this exact word from my language?",
+        "native": "Let me think about that for a second."
+      },
+      {
+        "mistake": "Sorry, my English is really bad... uh... maybe yes.",
+        "native": "That's a good question — honestly, I'd say..."
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "Your manager asks an unexpected question in a meeting and you need two seconds to think. What do you say?",
+        "answer": "That's a good question — let me think about that for a second."
+      },
+      {
+        "prompt": "You want to explain a tricky problem at work, but you forget the exact English word. How do you start?",
+        "answer": "How do I put this?"
+      }
+    ]
+  }
+]
