@@ -856,5 +856,101 @@
         "answer": "Could you make that with oat milk?"
       }
     ]
+  },
+  {
+    "ep_num": 11,
+    "id": "ep11_job_interview_english_v58",
+    "level": "A2–B1",
+    "playlist": "Work & Professional",
+    "title": "Job Interview English When Your Mind Goes Blank (Calm A2-B1 Answers)",
+    "topic_title": "Job Interview Answers When Your Mind Goes Blank",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep11/ep11_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep11/ep11_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep11/ep11_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep11/ep11_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep11/ep11_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep11/ep11_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep11/ep11_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep11/ep11_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep11/ep11_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep11/ep11_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "Let me collect...",
+        "buy time smoothly"
+      ],
+      [
+        "That is a really...",
+        "praise the prompt"
+      ],
+      [
+        "Let me approach...",
+        "shift perspective"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I don't know what to say now.",
+        "native": "Let me gather my thoughts for just a second."
+      },
+      {
+        "mistake": "I am thinking about my past job projects now.",
+        "native": "Let me walk you through my previous projects."
+      },
+      {
+        "mistake": "I forgot everything right now.",
+        "native": "Let me collect my thoughts for a second."
+      },
+      {
+        "mistake": "I look at this from another side now.",
+        "native": "Let me approach this from a different angle."
+      },
+      {
+        "mistake": "I do not know the answer right now.",
+        "native": "Let me collect my thoughts for a second."
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "The interviewer asks about your biggest weakness and your mind goes blank immediately!",
+        "answer": "Buying time shows composure under pressure."
+      },
+      {
+        "prompt": "The interviewer asks an abstract question about future industry trends.",
+        "answer": "Complimenting the question builds instant rapport."
+      }
+    ]
   }
 ]
