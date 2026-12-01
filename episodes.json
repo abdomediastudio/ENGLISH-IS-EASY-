@@ -952,5 +952,101 @@
         "answer": "Complimenting the question builds instant rapport."
       }
     ]
+  },
+  {
+    "ep_num": 12,
+    "id": "ep12_forgetting_a_word_v58",
+    "level": "A2–B1",
+    "playlist": "Speak Without Freezing",
+    "title": "What to Say When You Forget an English Word Mid-Sentence",
+    "topic_title": "What to Say When You Forget an English Word",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep12/ep12_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep12/ep12_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep12/ep12_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep12/ep12_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep12/ep12_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep12/ep12_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep12/ep12_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep12/ep12_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep12/ep12_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep12/ep12_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "It's on the tip of my tongue",
+        "Almost remembered"
+      ],
+      [
+        "What do you call it?",
+        "Asking for the word"
+      ],
+      [
+        "You know what I mean",
+        "Checking mutual understanding"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I am forgetting the word for this thing.",
+        "native": "What is the word I am looking for..."
+      },
+      {
+        "mistake": "My brain is frozen.",
+        "native": "It's like a thing for opening doors."
+      },
+      {
+        "mistake": "I forget the word now",
+        "native": "It's on the tip of my tongue"
+      },
+      {
+        "mistake": "Do you understand what my meaning is right now?",
+        "native": "You know what I mean, right?"
+      },
+      {
+        "mistake": "I forgot the exact English word for this item.",
+        "native": "It's completely on the tip of my tongue."
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "You forgot the word for 'umbrella' while it is raining outside. What do you say?",
+        "answer": "Say it's on the tip of my tongue"
+      },
+      {
+        "prompt": "You cannot remember the name of a kitchen tool. What do you ask?",
+        "answer": "Ask what do you call it"
+      }
+    ]
   }
 ]
