@@ -325,5 +325,101 @@
         "answer": "Take initiative without sounding aggressive."
       }
     ]
+  },
+  {
+    "ep_num": 5,
+    "id": "ep05_natural_small_talk_v58",
+    "level": "A2–B1",
+    "playlist": "Real-Life & Travel",
+    "title": "Small Talk in English Without Awkward Silence (7 Natural Starters)",
+    "topic_title": "Small Talk Without Awkward Silence",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep05/ep05_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep05/ep05_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep05/ep05_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep05/ep05_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep05/ep05_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep05/ep05_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep05/ep05_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep05/ep05_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep05/ep05_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep05/ep05_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "How is everything going?",
+        "Check general well-being"
+      ],
+      [
+        "What have you been up to?",
+        "Ask about recent activities"
+      ],
+      [
+        "It is really good to see you.",
+        "Express genuine happiness"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "How do you do this fine morning?",
+        "native": "Nice weather we're having today, right?"
+      },
+      {
+        "mistake": "What is your hobby?",
+        "native": "What do you like to do for fun?"
+      },
+      {
+        "mistake": "How are you doing your life today?",
+        "native": "How is everything going with you?"
+      },
+      {
+        "mistake": "I am very good to see you today.",
+        "native": "It is really good to see you again."
+      },
+      {
+        "mistake": "How are you doing today?",
+        "native": "How is everything going with you?"
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "You run into an old colleague at a busy coffee shop. Greet them warmly and ask about their life.",
+        "answer": "Show instant warmth and genuine interest"
+      },
+      {
+        "prompt": "You meet a friend you have not seen for months. Ask what they have been doing lately.",
+        "answer": "Invite friendly updates without pressure"
+      }
+    ]
   }
 ]
