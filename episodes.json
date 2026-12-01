@@ -517,5 +517,60 @@
         "answer": "I'm hoping to lead the team."
       }
     ]
+  },
+  {
+    "ep_num": 7,
+    "id": "ep07_fast_native_english_v58",
+    "level": "A2–B1",
+    "playlist": "Sound Like a Native",
+    "title": "Why Native Speakers Sound So Fast (Gonna, Wanna & Natural Linking)",
+    "topic_title": "Why Native Speakers Sound So Fast",
+    "pdfs": [],
+    "phrases": [
+      [
+        "out of the blue",
+        "unexpectedly"
+      ],
+      [
+        "hit the nail on the head",
+        "be exactly right"
+      ],
+      [
+        "call it a day",
+        "stop working"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "What do you want to do now?",
+        "native": "Whaddya wanna do now?"
+      },
+      {
+        "mistake": "What do you want to eat for dinner tonight?",
+        "native": "Whaddya wanna eat for dinner tonight?"
+      },
+      {
+        "mistake": "it happened very unexpectedly",
+        "native": "it happened completely out of the blue"
+      },
+      {
+        "mistake": "I want to stop work for today now.",
+        "native": "Let us call it a day."
+      },
+      {
+        "mistake": "I suddenly understood the problem completely now.",
+        "native": "You hit the nail on the head with that idea!"
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "Your friend arrives at your house completely unannounced. How do you say they appeared from nowhere?",
+        "answer": "Use connected speech to sound completely natural."
+      },
+      {
+        "prompt": "Your colleague correctly guesses the exact reason the project failed. What do you tell them?",
+        "answer": "You hit the nail on the head!"
+      }
+    ]
   }
 ]
