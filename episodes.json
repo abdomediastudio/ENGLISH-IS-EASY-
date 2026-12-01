@@ -1048,5 +1048,60 @@
         "answer": "Ask what do you call it"
       }
     ]
+  },
+  {
+    "ep_num": 13,
+    "id": "ep13_asking_for_directions_v58",
+    "level": "A2–B1",
+    "playlist": "Real-Life & Travel",
+    "title": "Asking for Directions in English Without Getting Confused",
+    "topic_title": "Asking for Directions & Getting Around Easily",
+    "pdfs": [],
+    "phrases": [
+      [
+        "Point toward station",
+        "Ask for general direction"
+      ],
+      [
+        "Right way for museum",
+        "Confirm your correct route"
+      ],
+      [
+        "How long to walk",
+        "Check travel duration"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "Could you please tell me where the station is locate",
+        "native": "Excuse me, how do I get to the station?"
+      },
+      {
+        "mistake": "Where is the train station located here",
+        "native": "Could you point me toward the train station?"
+      },
+      {
+        "mistake": "Where is station please?",
+        "native": "Could you point me toward the station?"
+      },
+      {
+        "mistake": "How much time I need for walk there?",
+        "native": "How long does it take to walk there?"
+      },
+      {
+        "mistake": "Where is the station please?",
+        "native": "Could you point me toward the station?"
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "You are lost near a busy subway exit. Ask a helpful stranger for the correct direction to the main train station right now.",
+        "answer": "Could you point me toward the station?"
+      },
+      {
+        "prompt": "You see a big historical building ahead, but you are not completely sure. Ask someone if this is the correct route for the museum.",
+        "answer": "Is this the right way for the museum?"
+      }
+    ]
   }
 ]
