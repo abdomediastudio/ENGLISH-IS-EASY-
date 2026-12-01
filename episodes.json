@@ -1515,5 +1515,60 @@
         "answer": "Can I try this on?"
       }
     ]
+  },
+  {
+    "ep_num": 20,
+    "id": "ep20_saying_no_politely_v58",
+    "level": "A2–B1",
+    "playlist": "Work & Professional",
+    "title": "How to Say No Politely in English at Work & With Friends",
+    "topic_title": "How to Say No Politely Without Feeling Guilty",
+    "pdfs": [],
+    "phrases": [
+      [
+        "I'd love to, but...",
+        "Polite initial interest"
+      ],
+      [
+        "My plate is full.",
+        "Firmly stating busyness"
+      ],
+      [
+        "I simply cannot take...",
+        "Absolute limit setting"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I cannot do it because I hate extra work.",
+        "native": "I would love to help, but my plate is totally full."
+      },
+      {
+        "mistake": "I can never help you ever.",
+        "native": "I wish I could help right now."
+      },
+      {
+        "mistake": "No, I have no time and I cannot help you.",
+        "native": "I'd love to, but I'm completely swamped right now."
+      },
+      {
+        "mistake": "No, I cannot do that work for you right now.",
+        "native": "I appreciate you asking, but I simply cannot take th"
+      },
+      {
+        "mistake": "I cannot help you because I am too busy now.",
+        "native": "I'd love to, but I'm completely swamped right now."
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "Your coworker asks you to take over their extra Friday shift right now. Say no using your plate is full!",
+        "answer": "Acknowledge the request warmly before declining."
+      },
+      {
+        "prompt": "A friend invites you to an impromptu weekend trip when you are exhausted. Say no!",
+        "answer": "Swamped shows you are extremely busy without being rude."
+      }
+    ]
   }
 ]
