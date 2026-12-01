@@ -664,5 +664,101 @@
         "answer": "Have you considered another angle on our quarterly goals?"
       }
     ]
+  },
+  {
+    "ep_num": 9,
+    "id": "ep09_daily_routine_english_v58",
+    "level": "A2–B1",
+    "playlist": "Speak Without Freezing",
+    "title": "Talk About Your Day Naturally in English (Stop Repeating 'Then I')",
+    "topic_title": "Talk About Your Day Naturally",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep09/ep09_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep09/ep09_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep09/ep09_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep09/ep09_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep09/ep09_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep09/ep09_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep09/ep09_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep09/ep09_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep09/ep09_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep09/ep09_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "wind down",
+        "relax after a long busy day"
+      ],
+      [
+        "get a head start",
+        "start early for advantage"
+      ],
+      [
+        "catch up on",
+        "finish missed tasks or news"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I wake up, then I eat breakfast, then I go out.",
+        "native": "My day was pretty chill, just the usual routine."
+      },
+      {
+        "mistake": "Today I did many works at my office desk.",
+        "native": "I had a super busy day at the office."
+      },
+      {
+        "mistake": "I relax myself after work.",
+        "native": "I need time to wind down after work."
+      },
+      {
+        "mistake": "I need to catch up the work.",
+        "native": "I need to catch up on my work."
+      },
+      {
+        "mistake": "I want to finish resting my mind now.",
+        "native": "I just want to wind down after work."
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "You wake up early to finish work. How do you describe this?",
+        "answer": "Use get a head start for early morning productivity."
+      },
+      {
+        "prompt": "You are relaxing on the sofa after work. What are you doing?",
+        "answer": "Use wind down to describe relaxing after a busy day."
+      }
+    ]
   }
 ]
