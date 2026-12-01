@@ -1103,5 +1103,101 @@
         "answer": "Is this the right way for the museum?"
       }
     ]
+  },
+  {
+    "ep_num": 14,
+    "id": "ep14_stop_saying_very_v58",
+    "level": "A2–B1",
+    "playlist": "Sound Like a Native",
+    "title": "Stop Saying 'Very' — 10 Simple Words Natives Use Every Day",
+    "topic_title": "Stop Saying Very — Stronger Everyday English",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep14/ep14_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep14/ep14_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep14/ep14_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep14/ep14_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep14/ep14_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep14/ep14_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep14/ep14_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep14/ep14_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep14/ep14_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep14/ep14_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "bone tired",
+        "completely exhausted"
+      ],
+      [
+        "crystal clear",
+        "totally obvious"
+      ],
+      [
+        "dead serious",
+        "not joking at all"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I am very tired today.",
+        "native": "I am completely exhausted today."
+      },
+      {
+        "mistake": "I am very scared of spiders.",
+        "native": "I am terrified of spiders."
+      },
+      {
+        "mistake": "I am very tired today.",
+        "native": "I am bone tired right now."
+      },
+      {
+        "mistake": "I am very serious about learning English grammar.",
+        "native": "I am dead serious about mastering English."
+      },
+      {
+        "mistake": "I am very tired today.",
+        "native": "I am bone tired today."
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "Your coworker asks if you really mean what you just said. Reply immediately with a strong phrase!",
+        "answer": "Say: I am dead serious."
+      },
+      {
+        "prompt": "Explain that the difficult presentation instructions are now completely obvious and easy to understand.",
+        "answer": "Say: It is crystal clear."
+      }
+    ]
   }
 ]
