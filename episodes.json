@@ -1350,5 +1350,60 @@
         "answer": "Where should I take this prescription?"
       }
     ]
+  },
+  {
+    "ep_num": 17,
+    "id": "ep17_tell_better_stories_v58",
+    "level": "A2–B1",
+    "playlist": "Speak Without Freezing",
+    "title": "How to Tell a Simple Story in English Naturally (Real Conversation)",
+    "topic_title": "Tell Everyday Stories Without Losing Listeners",
+    "pdfs": [],
+    "phrases": [
+      [
+        "turns out",
+        "Revealing a surprising fact"
+      ],
+      [
+        "long story short",
+        "Skipping straight to the end"
+      ],
+      [
+        "out of nowhere",
+        "Happening very suddenly"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "Yesterday I had a very bad experience on the bus.",
+        "native": "You will never believe what happened on my bus ride!"
+      },
+      {
+        "mistake": "I was very shocked when I saw the big bill.",
+        "native": "My jaw dropped when I saw that huge bill."
+      },
+      {
+        "mistake": "The result was that it rained.",
+        "native": "Turns out it rained."
+      },
+      {
+        "mistake": "The rain started from any place yesterday.",
+        "native": "The rain started completely out of nowhere."
+      },
+      {
+        "mistake": "I told him everything from the beginning to the end.",
+        "native": "Long story short, I shared the whole adventure with "
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "You are explaining how you unexpectedly found your missing keys in the fridge. How do you start the sentence?",
+        "answer": "Turns out my keys were hiding in the fridge."
+      },
+      {
+        "prompt": "A stray dog suddenly appeared while you were walking. How do you describe its surprising and unexpected arrival?",
+        "answer": "A friendly dog appeared out of nowhere."
+      }
+    ]
   }
 ]
