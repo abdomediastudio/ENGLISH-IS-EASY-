@@ -421,5 +421,101 @@
         "answer": "Invite friendly updates without pressure"
       }
     ]
+  },
+  {
+    "ep_num": 6,
+    "id": "ep06_polite_native_english_v58",
+    "level": "A2–B1",
+    "playlist": "Sound Like a Native",
+    "title": "Stop Saying 'I Want' — Sound Naturally Polite in English",
+    "topic_title": "Stop Saying I Want — Polite Everyday English",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep06/ep06_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep06/ep06_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep06/ep06_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep06/ep06_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep06/ep06_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep06/ep06_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep06/ep06_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep06/ep06_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep06/ep06_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep06/ep06_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "I'd love to",
+        "Warm enthusiastic agreement"
+      ],
+      [
+        "Could I grab",
+        "Friendly casual request"
+      ],
+      [
+        "I'm hoping to",
+        "Gentle career ambition"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I want a coffee.",
+        "native": "I would like a coffee, please."
+      },
+      {
+        "mistake": "I want the bill now.",
+        "native": "Could we get the bill, please?"
+      },
+      {
+        "mistake": "I want that coffee",
+        "native": "I would love a fresh coffee please"
+      },
+      {
+        "mistake": "I am hoping want to join this new project team.",
+        "native": "I'm hoping to join this new project team."
+      },
+      {
+        "mistake": "I want a coffee right now.",
+        "native": "Could I grab a fresh coffee, please?"
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "You are at a busy café counter. Ask the barista politely for a large cappuccino using a new phrase.",
+        "answer": "Could I grab a large cappuccino, please?"
+      },
+      {
+        "prompt": "You are talking to your manager about an upcoming project. Express your desire to lead the team.",
+        "answer": "I'm hoping to lead the team."
+      }
+    ]
   }
 ]
