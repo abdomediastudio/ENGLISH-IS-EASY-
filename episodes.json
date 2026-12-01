@@ -133,5 +133,101 @@
         "answer": "Use polite pointing phrases"
       }
     ]
+  },
+  {
+    "ep_num": 3,
+    "id": "ep03_think_in_english_v58",
+    "level": "A2–B1",
+    "playlist": "Speak Without Freezing",
+    "title": "Stop Translating in Your Head — How to Think in English Naturally",
+    "topic_title": "Stop Translating in Your Head and Think in English",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep03/ep03_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep03/ep03_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep03/ep03_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep03/ep03_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep03/ep03_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep03/ep03_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep03/ep03_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep03/ep03_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep03/ep03_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep03/ep03_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "It slips my mind",
+        "Forgot something temporarily"
+      ],
+      [
+        "Let's touch base",
+        "Connect for a quick chat"
+      ],
+      [
+        "I'm all ears",
+        "Ready to listen closely"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I have twenty years",
+        "native": "I am twenty years old"
+      },
+      {
+        "mistake": "I am thinking to buy a new car tomorrow.",
+        "native": "I am thinking about buying a new car."
+      },
+      {
+        "mistake": "My memory went away completely.",
+        "native": "Oh, it completely slips my mind right now."
+      },
+      {
+        "mistake": "I am having all my ears open now.",
+        "native": "Go ahead, I'm all ears."
+      },
+      {
+        "mistake": "I forgot about it.",
+        "native": "It slips my mind completely."
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "Your colleague asks about yesterday's meeting, but you totally forgot the details. What do you say instantly in English?",
+        "answer": "Say 'It slips my mind' when you forget something."
+      },
+      {
+        "prompt": "You want to schedule a quick chat with your project manager tomorrow afternoon. How do you propose it?",
+        "answer": "Use 'Let's touch base' to schedule a quick chat."
+      }
+    ]
   }
 ]
