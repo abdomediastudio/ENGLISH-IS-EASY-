@@ -572,5 +572,97 @@
         "answer": "You hit the nail on the head!"
       }
     ]
+  },
+  {
+    "ep_num": 8,
+    "id": "ep08_disagree_politely_v58",
+    "level": "A2–B1",
+    "playlist": "Work & Professional",
+    "title": "How to Disagree Politely in English Without Sounding Rude",
+    "topic_title": "How to Disagree Politely at Work",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep08/ep08_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep08/ep08_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep08/ep08_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep08/ep08_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep08/ep08_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep08/ep08_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep08/ep08_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep08/ep08_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep08/ep08_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep08/ep08_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "I see it a bit differently",
+        "Share a respectful alternative view"
+      ],
+      [
+        "That is one way to look at it",
+        "Acknowledge before disagreeing"
+      ],
+      [
+        "Have you considered another",
+        "Prompt a fresh perspective gently"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "You are wrong about this plan.",
+        "native": "I see it a bit differently here."
+      },
+      {
+        "mistake": "Your idea is totally wrong.",
+        "native": "I see it a bit differently."
+      },
+      {
+        "mistake": "Did you think of any other way at all?",
+        "native": "Have you considered another angle?"
+      },
+      {
+        "mistake": "You are completely wrong about this project plan.",
+        "native": "I see it a bit differently regarding the timeline."
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "Your colleague says we should cancel Friday's meeting. Disagree politely using your preferred phrase.",
+        "answer": "I see it a bit differently because we need team updates."
+      },
+      {
+        "prompt": "Your manager suggests cutting the project budget. Disagree and offer another viewpoint.",
+        "answer": "Have you considered another angle on our quarterly goals?"
+      }
+    ]
   }
 ]
