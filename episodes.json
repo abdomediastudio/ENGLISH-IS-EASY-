@@ -1405,5 +1405,60 @@
         "answer": "A friendly dog appeared out of nowhere."
       }
     ]
+  },
+  {
+    "ep_num": 18,
+    "id": "ep18_natural_filler_words_v58",
+    "level": "A2–B1",
+    "playlist": "Sound Like a Native",
+    "title": "Natural English Filler Words That Buy You Time Without 'Umm'",
+    "topic_title": "Smart Filler Words Natives Actually Use",
+    "pdfs": [],
+    "phrases": [
+      [
+        "You know",
+        "Buying thinking time casually"
+      ],
+      [
+        "I mean",
+        "Clarifying your exact point"
+      ],
+      [
+        "At the end of the day",
+        "Stating the final conclusion"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "Um, I am thinking about this very hard right now.",
+        "native": "You know, I am kind of on the fence about this."
+      },
+      {
+        "mistake": "I am thinking about what to say next.",
+        "native": "Let me see, how can I put this?"
+      },
+      {
+        "mistake": "As you possess this knowledge",
+        "native": "You know, this coffee is amazing."
+      },
+      {
+        "mistake": "In conclusion of all things, we must decide now.",
+        "native": "At the end of the day, we must decide now."
+      },
+      {
+        "mistake": "At last, we must decide everything right now.",
+        "native": "At the end of the day, we need to choose."
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "Your friend asks why you changed your weekend plans completely. How do you start your answer using filler words?",
+        "answer": "Use filler words to buy thinking time while speaking."
+      },
+      {
+        "prompt": "Someone asks you to summarize a difficult meeting at work. How do you conclude your summary?",
+        "answer": "Summarize key points with confidence using native phrases."
+      }
+    ]
   }
 ]
