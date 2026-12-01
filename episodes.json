@@ -760,5 +760,101 @@
         "answer": "Use wind down to describe relaxing after a busy day."
       }
     ]
+  },
+  {
+    "ep_num": 10,
+    "id": "ep10_cafe_restaurant_english_v58",
+    "level": "A2–B1",
+    "playlist": "Real-Life & Travel",
+    "title": "Ordering Food & Coffee Like a Local (Real Cafe Dialogue + Shadowing)",
+    "topic_title": "Ordering Food & Coffee Like a Local",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep10/ep10_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep10/ep10_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep10/ep10_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep10/ep10_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep10/ep10_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep10/ep10_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep10/ep10_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep10/ep10_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep10/ep10_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep10/ep10_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "Could I grab a flat white?",
+        "Polite coffee request"
+      ],
+      [
+        "Can I get that to go?",
+        "Takeaway request"
+      ],
+      [
+        "Could you make that with oat",
+        "Milk substitution"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I would like to purchase one coffee please",
+        "native": "Can I grab a flat white please?"
+      },
+      {
+        "mistake": "Give me one coffee with milk please.",
+        "native": "Could I please get a latte to go?"
+      },
+      {
+        "mistake": "I want to purchase one coffee now",
+        "native": "Could I grab a flat white, please?"
+      },
+      {
+        "mistake": "Give me coffee with oat milk please.",
+        "native": "Could you make that with oat milk?"
+      },
+      {
+        "mistake": "I want a flat white to go with oat milk.",
+        "native": "Could I grab a flat white, please?"
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "You are at a busy café counter. Ask the barista politely for a flat white coffee to take away.",
+        "answer": "Could I grab a flat white to go?"
+      },
+      {
+        "prompt": "Order your usual coffee, but make sure to request dairy-free oat milk instead of regular cow's milk.",
+        "answer": "Could you make that with oat milk?"
+      }
+    ]
   }
 ]
