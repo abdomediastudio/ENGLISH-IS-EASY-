@@ -1199,5 +1199,101 @@
         "answer": "Say: It is crystal clear."
       }
     ]
+  },
+  {
+    "ep_num": 15,
+    "id": "ep15_english_phone_calls_v58",
+    "level": "A2–B1",
+    "playlist": "Work & Professional",
+    "title": "English Phone & Zoom Calls Without Panic (Essential Phrases + Drill)",
+    "topic_title": "Surviving English Phone & Zoom Calls Calmly",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep15/ep15_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep15/ep15_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep15/ep15_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep15/ep15_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep15/ep15_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep15/ep15_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep15/ep15_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep15/ep15_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep15/ep15_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep15/ep15_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "Bear with me a second",
+        "Ask someone to wait a moment"
+      ],
+      [
+        "Let me double-check",
+        "Verify information carefully"
+      ],
+      [
+        "You broke up",
+        "Mention a connection glitch"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I am understanding you very well right now.",
+        "native": "I hear you loud and clear."
+      },
+      {
+        "mistake": "I didn't understand what you said just now.",
+        "native": "Could you run that by me one more time?"
+      },
+      {
+        "mistake": "Please wait for me a moment",
+        "native": "Could you bear with me a second"
+      },
+      {
+        "mistake": "I did not hear your voice because internet was bad.",
+        "native": "Sorry, you broke up for a second there."
+      },
+      {
+        "mistake": "Can you repeat that right now?",
+        "native": "Could you bear with me a second?"
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "Your internet freezes during a video meeting. What do you say immediately?",
+        "answer": "Sorry, you broke up for a second."
+      },
+      {
+        "prompt": "A colleague asks for a file while you are opening a document. What do you say?",
+        "answer": "Could you bear with me a second?"
+      }
+    ]
   }
 ]
