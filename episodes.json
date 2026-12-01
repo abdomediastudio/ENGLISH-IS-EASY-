@@ -229,5 +229,101 @@
         "answer": "Use 'Let's touch base' to schedule a quick chat."
       }
     ]
+  },
+  {
+    "ep_num": 4,
+    "id": "ep04_work_meetings_english_v58",
+    "level": "A2–B1",
+    "playlist": "Work & Professional",
+    "title": "Speak Clearly in Work Meetings When You Feel Nervous (A2-B1 Podcast)",
+    "topic_title": "Speak Clearly in Work Meetings When Nervous",
+    "pdfs": [
+      {
+        "lang": "ar",
+        "path": "pdfs/ep04/ep04_ar.pdf"
+      },
+      {
+        "lang": "es",
+        "path": "pdfs/ep04/ep04_es.pdf"
+      },
+      {
+        "lang": "de",
+        "path": "pdfs/ep04/ep04_de.pdf"
+      },
+      {
+        "lang": "fr",
+        "path": "pdfs/ep04/ep04_fr.pdf"
+      },
+      {
+        "lang": "pt",
+        "path": "pdfs/ep04/ep04_pt.pdf"
+      },
+      {
+        "lang": "tr",
+        "path": "pdfs/ep04/ep04_tr.pdf"
+      },
+      {
+        "lang": "it",
+        "path": "pdfs/ep04/ep04_it.pdf"
+      },
+      {
+        "lang": "ru",
+        "path": "pdfs/ep04/ep04_ru.pdf"
+      },
+      {
+        "lang": "id",
+        "path": "pdfs/ep04/ep04_id.pdf"
+      },
+      {
+        "lang": "vi",
+        "path": "pdfs/ep04/ep04_vi.pdf"
+      }
+    ],
+    "phrases": [
+      [
+        "let me jump in here",
+        "Take your turn smoothly"
+      ],
+      [
+        "just to build on that",
+        "Add to previous ideas"
+      ],
+      [
+        "correct me if I'm wrong",
+        "Polite disagreement"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I want to say my opinion about this project.",
+        "native": "I'd like to jump in with a quick thought here."
+      },
+      {
+        "mistake": "Sorry, my English is very bad.",
+        "native": "Let me rephrase that to be clearer."
+      },
+      {
+        "mistake": "I want to speak now because it is my turn",
+        "native": "Let me jump in here for a quick second"
+      },
+      {
+        "mistake": "If you are wrong, tell me now.",
+        "native": "Correct me if I'm wrong, but wasn't the deadline Fri"
+      },
+      {
+        "mistake": "I disagree with your point entirely.",
+        "native": "Correct me if I'm wrong, but perhaps we should look "
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "Your colleague just shared an incorrect sales number. Break in politely using our first core phrase!",
+        "answer": "Use softening phrases to correct colleagues smoothly."
+      },
+      {
+        "prompt": "Your boss mentions expanding the project scope. Add your own valuable idea right now!",
+        "answer": "Take initiative without sounding aggressive."
+      }
+    ]
   }
 ]
