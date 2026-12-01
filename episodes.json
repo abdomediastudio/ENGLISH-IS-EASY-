@@ -1460,5 +1460,60 @@
         "answer": "Summarize key points with confidence using native phrases."
       }
     ]
+  },
+  {
+    "ep_num": 19,
+    "id": "ep19_shopping_returns_v58",
+    "level": "A2–B1",
+    "playlist": "Real-Life & Travel",
+    "title": "Shopping & Returning Items in English (Polite Store Phrases)",
+    "topic_title": "Shopping, Sizes & Easy Returns in English",
+    "pdfs": [],
+    "phrases": [
+      [
+        "Do you carry this in a medium?",
+        "Check available sizes easily"
+      ],
+      [
+        "Can I try this on?",
+        "Request fitting room access"
+      ],
+      [
+        "Just looking, thanks!",
+        "Politely decline sales help"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I want to change this jacket for bigger size.",
+        "native": "Can I exchange this for a larger size?"
+      },
+      {
+        "mistake": "Give me bigger size please.",
+        "native": "Do you have this in a medium?"
+      },
+      {
+        "mistake": "Have you this middle size?",
+        "native": "Do you carry this in a medium?"
+      },
+      {
+        "mistake": "I am only looking at things right now.",
+        "native": "Just looking, thanks!"
+      },
+      {
+        "mistake": "Do you have this medium size?",
+        "native": "Do you carry this in a medium?"
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "You spot a gorgeous sweater on the rack, but you need to check if they have your size in medium. What do you say?",
+        "answer": "Do you carry this in a medium?"
+      },
+      {
+        "prompt": "You are holding a jacket and want to see how it looks on you before buying. What do you ask?",
+        "answer": "Can I try this on?"
+      }
+    ]
   }
 ]
