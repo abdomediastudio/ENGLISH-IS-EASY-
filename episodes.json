@@ -1295,5 +1295,60 @@
         "answer": "Could you bear with me a second?"
       }
     ]
+  },
+  {
+    "ep_num": 16,
+    "id": "ep16_doctor_pharmacy_v58",
+    "level": "A2–B1",
+    "playlist": "Real-Life & Travel",
+    "title": "At the Doctor & Pharmacy in English (Describe Symptoms Clearly)",
+    "topic_title": "At the Doctor and Pharmacy in English",
+    "pdfs": [],
+    "phrases": [
+      [
+        "Feeling under the weather",
+        "Feeling sick or unwell"
+      ],
+      [
+        "Take this prescription",
+        "Where to submit your doctor note"
+      ],
+      [
+        "Get this refilled",
+        "Requesting more medicine"
+      ]
+    ],
+    "mistakes": [
+      {
+        "mistake": "I have pain in my stomach region.",
+        "native": "My stomach has been hurting since yesterday."
+      },
+      {
+        "mistake": "My stomach is paining me right now.",
+        "native": "I have a sharp pain in my stomach."
+      },
+      {
+        "mistake": "My body is sick today",
+        "native": "I've been feeling under the weather"
+      },
+      {
+        "mistake": "Can you give me more of these same pills again?",
+        "native": "Can I get this refilled please"
+      },
+      {
+        "mistake": "Where do I give this prescription paper?",
+        "native": "Where should I take this prescription?"
+      }
+    ],
+    "quizzes": [
+      {
+        "prompt": "You wake up feeling really sick before work. What do you tell your boss?",
+        "answer": "Say I've been feeling under the weather clearly."
+      },
+      {
+        "prompt": "You arrive at the pharmacy with a paper note from your doctor. Ask where to go.",
+        "answer": "Where should I take this prescription?"
+      }
+    ]
   }
 ]
